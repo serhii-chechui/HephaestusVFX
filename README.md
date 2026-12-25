@@ -33,7 +33,7 @@ Extenject (Zenject) from OpenUPM. Add both registries and the package to your
     }
   ],
   "dependencies": {
-    "com.wtfgames.hephaestus.vfx": "2.0.2"
+    "com.wtfgames.hephaestus.vfx": "2.0.3"
   }
 }
 ```
@@ -133,7 +133,5 @@ editor. To run them in a project, add the package to `testables` in
 
 Copyright (C) 2021-2026 Serhii Chechui (WTFGames).
 
-Hephaestus VFX is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version (`GPL-3.0-or-later`). See [LICENSE.md](LICENSE.md) for the full text.
+Hephaestus VFX is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.
