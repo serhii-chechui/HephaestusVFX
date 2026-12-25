@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file in accordance with the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines.
 
-## [Unreleased]
+## [2.0.3] - 2026-12-25
 
 ### Changed
 
